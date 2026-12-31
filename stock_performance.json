@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T22:32:44Z",
+ "updated": "2026-12-31T01:55:08Z",
  "fx_to_krw": {
   "USD": 1370,
   "HKD": 175,
@@ -3909,7 +3909,7 @@
    "country": "기타",
    "currency": "EUR",
    "market_cap_krw_tril": 17.6,
-   "market_cap_krw_eok": 175927.4,
+   "market_cap_krw_eok": 175536.6,
    "returns": {
     "d1": 0.1,
     "d5": 1.3,
@@ -7752,7 +7752,7 @@
    "country": "중국",
    "currency": "CNY",
    "market_cap_krw_tril": 1.3,
-   "market_cap_krw_eok": 12862.0,
+   "market_cap_krw_eok": 12968.8,
    "returns": {
     "d1": -0.9,
     "d5": -2.1,
@@ -21457,7 +21457,7 @@
    "country": "중국",
    "currency": "CNY",
    "market_cap_krw_tril": 2.8,
-   "market_cap_krw_eok": 27881.7,
+   "market_cap_krw_eok": 28223.4,
    "returns": {
     "d1": -2.0,
     "d5": -1.2,
@@ -23675,7 +23675,7 @@
    "market_cap_krw_tril": 1.4,
    "market_cap_krw_eok": 14448.0,
    "returns": {
-    "d1": 0.0,
+    "d1": -0.0,
     "d5": -3.9,
     "m1": -1.8,
     "m3": -4.4,
@@ -31337,7 +31337,7 @@
    "country": "중국",
    "currency": "CNY",
    "market_cap_krw_tril": 3.3,
-   "market_cap_krw_eok": 32887.7,
+   "market_cap_krw_eok": 32904.5,
    "returns": {
     "d1": -0.2,
     "d5": 1.3,
@@ -32443,7 +32443,7 @@
    "country": "중국",
    "currency": "HKD",
    "market_cap_krw_tril": 2.5,
-   "market_cap_krw_eok": 24500.4,
+   "market_cap_krw_eok": 24966.1,
    "returns": {
     "d1": 1.1,
     "d5": 2.0,
@@ -32996,7 +32996,7 @@
    "country": "중국",
    "currency": "HKD",
    "market_cap_krw_tril": 1.1,
-   "market_cap_krw_eok": 11125.3,
+   "market_cap_krw_eok": 11043.6,
    "returns": {
     "d1": -1.5,
     "d5": -0.6,
@@ -50885,13 +50885,13 @@
    "market_cap_krw_tril": 0.1,
    "market_cap_krw_eok": 886.7,
    "returns": {
-    "d1": -6.9,
-    "d5": -0.1,
+    "d1": -6.8,
+    "d5": 0.0,
     "m1": -4.7,
     "m3": -55.3,
     "m6": -81.0,
     "y1": -53.7,
-    "ytd": -52.7
+    "ytd": -52.6
    },
    "as_of": "2026-12-30",
    "price_source": "yfinance",
@@ -51418,7 +51418,7 @@
      0.9,
      0.877,
      0.94,
-     0.8755
+     0.876
     ]
    },
    "foreign_ratio": null,
@@ -52514,7 +52514,7 @@
    "country": "기타",
    "currency": "HKD",
    "market_cap_krw_tril": 0.1,
-   "market_cap_krw_eok": 1267.5,
+   "market_cap_krw_eok": 1259.4,
    "returns": {
     "d1": 1.3,
     "d5": -2.2,
@@ -67951,7 +67951,7 @@
    "market_cap_krw_tril": 0.3,
    "market_cap_krw_eok": 3447.8,
    "returns": {
-    "d1": 0.0,
+    "d1": -0.0,
     "d5": -0.4,
     "m1": 25.5,
     "m3": 11.7,
@@ -76630,8 +76630,8 @@
    "market": "CN",
    "country": "중국",
    "currency": "CNY",
-   "market_cap_krw_tril": 42.7,
-   "market_cap_krw_eok": 426569.2,
+   "market_cap_krw_tril": 42.3,
+   "market_cap_krw_eok": 423437.9,
    "returns": {
     "d1": 1.7,
     "d5": 1.3,
@@ -78843,8 +78843,8 @@
    "market": "CN",
    "country": "중국",
    "currency": "CNY",
-   "market_cap_krw_tril": 18.1,
-   "market_cap_krw_eok": 181127.7,
+   "market_cap_krw_tril": 18.2,
+   "market_cap_krw_eok": 182129.9,
    "returns": {
     "d1": 0.0,
     "d5": -0.9,
@@ -84349,7 +84349,7 @@
    "market_cap_krw_tril": 0.0,
    "market_cap_krw_eok": 126.7,
    "returns": {
-    "d1": -1.0,
+    "d1": -0.9,
     "d5": -46.7,
     "m1": -50.9,
     "m3": -82.5,
@@ -84882,7 +84882,7 @@
      0.127,
      0.108,
      0.113,
-     0.1119
+     0.112
     ]
    },
    "foreign_ratio": null,
@@ -87114,7 +87114,7 @@
    "country": "중국",
    "currency": "CNY",
    "market_cap_krw_tril": 1.8,
-   "market_cap_krw_eok": 18134.3,
+   "market_cap_krw_eok": 18208.4,
    "returns": {
     "d1": 0.4,
     "d5": 0.0,
@@ -89329,7 +89329,7 @@
    "country": "기타",
    "currency": "TWD",
    "market_cap_krw_tril": 0.5,
-   "market_cap_krw_eok": 5366.9,
+   "market_cap_krw_eok": 5389.2,
    "returns": {
     "d1": -0.4,
     "d5": -1.2,
@@ -89883,7 +89883,7 @@
    "country": "중국",
    "currency": "HKD",
    "market_cap_krw_tril": 0.7,
-   "market_cap_krw_eok": 7486.4,
+   "market_cap_krw_eok": 7390.8,
    "returns": {
     "d1": 0.8,
     "d5": 0.5,
@@ -102495,8 +102495,8 @@
    "market": "DE",
    "country": "기타",
    "currency": "EUR",
-   "market_cap_krw_tril": 45.1,
-   "market_cap_krw_eok": 450953.7,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": 0.2,
     "d5": 3.4,
@@ -107509,7 +107509,7 @@
    "country": "중국",
    "currency": "CNY",
    "market_cap_krw_tril": 4.0,
-   "market_cap_krw_eok": 39928.6,
+   "market_cap_krw_eok": 40138.7,
    "returns": {
     "d1": -1.2,
     "d5": -1.4,
@@ -109720,8 +109720,8 @@
    "market": "HK",
    "country": "중국",
    "currency": "HKD",
-   "market_cap_krw_tril": 1.2,
-   "market_cap_krw_eok": 12373.0,
+   "market_cap_krw_tril": 1.3,
+   "market_cap_krw_eok": 12550.2,
    "returns": {
     "d1": 5.3,
     "d5": -6.8,
@@ -110274,7 +110274,7 @@
    "country": "중국",
    "currency": "HKD",
    "market_cap_krw_tril": 1.4,
-   "market_cap_krw_eok": 13933.0,
+   "market_cap_krw_eok": 13974.7,
    "returns": {
     "d1": -3.2,
     "d5": -2.9,
@@ -110827,7 +110827,7 @@
    "country": "중국",
    "currency": "HKD",
    "market_cap_krw_tril": 0.4,
-   "market_cap_krw_eok": 4389.5,
+   "market_cap_krw_eok": 4448.0,
    "returns": {
     "d1": -3.4,
     "d5": -9.5,
@@ -118517,7 +118517,7 @@
    "country": "중국",
    "currency": "HKD",
    "market_cap_krw_tril": 0.9,
-   "market_cap_krw_eok": 9242.0,
+   "market_cap_krw_eok": 9251.2,
    "returns": {
     "d1": 0.1,
     "d5": -3.4,
@@ -120730,7 +120730,7 @@
    "country": "중국",
    "currency": "HKD",
    "market_cap_krw_tril": 1.5,
-   "market_cap_krw_eok": 14922.2,
+   "market_cap_krw_eok": 14868.0,
    "returns": {
     "d1": -1.3,
     "d5": -16.7,
@@ -122326,7 +122326,7 @@
    "country": "중국",
    "currency": "CNY",
    "market_cap_krw_tril": 1.0,
-   "market_cap_krw_eok": 9775.3,
+   "market_cap_krw_eok": 9925.9,
    "returns": {
     "d1": -1.7,
     "d5": -1.4,
@@ -128759,8 +128759,8 @@
    "market": "HK",
    "country": "중국",
    "currency": "HKD",
-   "market_cap_krw_tril": 6.1,
-   "market_cap_krw_eok": 61278.5,
+   "market_cap_krw_tril": 6.2,
+   "market_cap_krw_eok": 61680.8,
    "returns": {
     "d1": -4.2,
     "d5": -10.5,
@@ -129312,8 +129312,8 @@
    "market": "CN",
    "country": "중국",
    "currency": "CNY",
-   "market_cap_krw_tril": 51.0,
-   "market_cap_krw_eok": 510156.9,
+   "market_cap_krw_tril": 50.9,
+   "market_cap_krw_eok": 508965.8,
    "returns": {
     "d1": -2.2,
     "d5": -0.9,
@@ -133312,8 +133312,8 @@
    "market": "HK",
    "country": "중국",
    "currency": "HKD",
-   "market_cap_krw_tril": 20.7,
-   "market_cap_krw_eok": 206522.1,
+   "market_cap_krw_tril": 20.8,
+   "market_cap_krw_eok": 208419.9,
    "returns": {
     "d1": 0.7,
     "d5": 2.5,
@@ -138766,7 +138766,7 @@
    "country": "중국",
    "currency": "HKD",
    "market_cap_krw_tril": 1.7,
-   "market_cap_krw_eok": 17268.2,
+   "market_cap_krw_eok": 17435.7,
    "returns": {
     "d1": -0.1,
     "d5": -1.8,
@@ -155155,8 +155155,8 @@
    "market": "HK",
    "country": "중국",
    "currency": "HKD",
-   "market_cap_krw_tril": 108.0,
-   "market_cap_krw_eok": 1080274.0,
+   "market_cap_krw_tril": 110.4,
+   "market_cap_krw_eok": 1103642.9,
    "returns": {
     "d1": 0.7,
     "d5": 3.4,
@@ -157901,7 +157901,7 @@
     "d1": -0.8,
     "d5": 0.8,
     "m1": 7.6,
-    "m3": 1.3,
+    "m3": 1.4,
     "m6": 60.0,
     "y1": 64.1,
     "ytd": 21.6
@@ -158448,8 +158448,8 @@
    "market": "HK",
    "country": "중국",
    "currency": "HKD",
-   "market_cap_krw_tril": 37.9,
-   "market_cap_krw_eok": 379452.4,
+   "market_cap_krw_tril": 39.0,
+   "market_cap_krw_eok": 389561.5,
    "returns": {
     "d1": 2.2,
     "d5": 4.0,
@@ -161218,8 +161218,8 @@
    "market": "HK",
    "country": "중국",
    "currency": "HKD",
-   "market_cap_krw_tril": 15.0,
-   "market_cap_krw_eok": 149817.2,
+   "market_cap_krw_tril": 15.1,
+   "market_cap_krw_eok": 151493.4,
    "returns": {
     "d1": 0.1,
     "d5": -1.5,
@@ -161772,8 +161772,8 @@
    "market": "HK",
    "country": "중국",
    "currency": "HKD",
-   "market_cap_krw_tril": 4.6,
-   "market_cap_krw_eok": 46241.8,
+   "market_cap_krw_tril": 4.7,
+   "market_cap_krw_eok": 46750.6,
    "returns": {
     "d1": -1.8,
     "d5": 0.7,
@@ -166755,7 +166755,7 @@
    "market_cap_krw_tril": 2.9,
    "market_cap_krw_eok": 28827.6,
    "returns": {
-    "d1": 0.0,
+    "d1": -0.0,
     "d5": -3.2,
     "m1": 2.5,
     "m3": -12.5,
@@ -177812,8 +177812,8 @@
    "market": "HK",
    "country": "중국",
    "currency": "HKD",
-   "market_cap_krw_tril": 2.7,
-   "market_cap_krw_eok": 26949.0,
+   "market_cap_krw_tril": 2.8,
+   "market_cap_krw_eok": 28426.8,
    "returns": {
     "d1": -1.1,
     "d5": -15.7,
@@ -178344,7 +178344,7 @@
    "market_cap_krw_tril": 0.0,
    "market_cap_krw_eok": 246.4,
    "returns": {
-    "d1": 0.0,
+    "d1": -0.0,
     "d5": -1.0,
     "m1": -20.1,
     "m3": -41.6,
